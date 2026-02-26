@@ -1,2 +1,2 @@
 # leetcode
-Auto-generated contributions
+
